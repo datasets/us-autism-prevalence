@@ -1,0 +1,5 @@
+Typed out by hand on 23 December 2026 from tables the CDC printed as pictures, and checked twice against them (once by eye at double size, once by arithmetic: every rate is identified / children, and the columns add up to the CDC's totals of 187,761 and 1,252 for 2000 and 407,578 and 2,685 for 2002).
+
+- 2000.csv: Tables 1 and 2 of MMWR Surveillance Summaries 56(SS-1), 9 February 2007, pages 1 to 11: https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5601a1.htm. Pictures: ../images/2000-table-1.gif, ../images/2000-table-2.gif.
+- 2002.csv: Tables 1, 2 and 3 of the same issue, pages 12 to 28: https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5601a2.htm. Pictures: ../images/2002-table-1.gif, -2.gif, -3.gif. Two misprints are put right: South Carolina's boys-to-girls ratio is printed "3.41" for 3.4:1, and the top of West Virginia's range for boys "13.12" for 13.1.
+- 2004.csv: the network average, which that report gives in its text and not in a table: "The average across all sites was 8.0 (CI = 7.6--8.4) per 1,000 children." MMWR Surveillance Summaries 58(SS-10), 18 December 2009, appendix: https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5810a2.htm.

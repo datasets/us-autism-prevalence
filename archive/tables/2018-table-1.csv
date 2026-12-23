@@ -1,0 +1,15 @@
+TITLE,"Surveillance sites and data sources used for surveillance in each site — Autism and Developmental Disabilities Monitoring Network, 11 sites, United States, 2018"
+Site,Surveillance area description,Total population aged 8 yrs,% Male,"% White, non-Hispanic","% Black, non-Hispanic",% Hispanic,% Asian/Pacific Islander,% American Indian/Alaska Native,Types of data sources used,Education data sources (% population coverage)*,% of requested records fully accessible for chart review
+Arizona,Part of one county in metropolitan Phoenix,"13,313†",51.1,42.7,7.2,42.9,3.8,3.4,"Health, education",100,100
+Arkansas,21 counties in central Arkansas,"15,435",51.5,63.6,25.0,9.5,1.4,0.4,"Health, education",100,98.1
+California,Part of one county in metropolitan San Diego,"15,076†",50.9,24.3,9.5,51.8,14.0,0.4,"Health, education, state developmental disability services",100,99.8
+Georgia,Two counties in metropolitan Atlanta,"23,580",50.9,25.9,40.5,24.5,8.9,0.2,"Health, education",100,66.6
+Maryland,Five counties in suburban Baltimore,"20,666",50.7,55.3,25.8,8.9,9.8,0.3,"Health, education",100,31.4
+Minnesota,Parts of three counties in the Twin Cities metropolitan area,"10,081†",51.2,51.1,24.7,14.3,8.3,1.7,"Health, education",100,99.9
+Missouri,Five counties in metropolitan St. Louis,"24,481",51.3,65.6,25.2,5.1,3.8,0.2,Health,0§,100
+New Jersey,Part of two counties in New York metropolitan area,"17,289†",51.5,28.0,32.3,33.8,5.6,0.3,"Health, education",100,99.7
+Tennessee,11 counties in middle Tennessee,"25,237",51.2,62.8,19.6,13.9,3.3,0.3,"Health, education",100,85.4
+Utah,Three counties in northern Utah,"25,459",51.3,71.1,2.5,21.2,4.5,0.6,"Health, education, early intervention",100,67.7
+Wisconsin,Eight counties in southeastern Wisconsin,"29,664",50.9,57.5,19.4,17.4,5.2,0.5,"Health, education, Medicaid claims, state-funded long-term care program",24.1,100
+Total,"220,281",51.1,51.6,21.2,20.5,6.0,0.6,87.1
+FOOTNOTES,"* For public schools in the surveillance area.† Denominator excludes school districts that were not included in the surveillance area, calculated from National Center for Education Statistics enrollment counts of third graders during the 2018–19 school year.§ Education data at this site could be collected if they were included in a child’s medical or service records."

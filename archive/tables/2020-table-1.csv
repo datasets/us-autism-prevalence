@@ -1,0 +1,15 @@
+TITLE,"Surveillance sites and data sources used for surveillance in each site — Autism and Developmental Disabilities Monitoring Network, 11 sites, United States, 2020"
+Site,Surveillance area description,Total population aged 8 yrs,% American Indian or Alaska Native*,% Asian or Pacific Islander,% Black,% Hispanic,% White,% Two or more races,Types of data sources used†,Education data sources (% population coverage)§,% of requested records fully accessible for chart review
+Arizona,Part of one county in metropolitan Phoenix,"13,118¶",3.1,2.9,6.8,41.8,40.3,5.1,"Health, education, Medicaid",100,100
+Arkansas,21 counties in central Arkansas,"15,432",0.3,1.3,24.2,9.1,60.8,4.2,"Health, education",100,100
+California,Part of one county in metropolitan San Diego,"15,828¶",0.3,11.9,7.1,49.4,23.1,8.3,"Health, education, state developmental disability services",100,100
+Georgia,Two counties in metropolitan Atlanta,"21,921",0.1,7.4,51.1,11.8,25.7,3.9,"Health, education",97.6,85.9
+Maryland,Five counties in suburban Baltimore,"21,278",0.2,9.5,23.9,9.0,51.2,6.1,"Health, education, early intervention",100,71.5
+Minnesota,Parts of three counties in the Twin Cities metropolitan area,"16,150¶",1.1,16.3,23.3,10.9,41.8,6.6,"Health, education",100,100
+Missouri,Five counties in metropolitan St. Louis,"24,561",0.1,3.4,23.8,4.8,63.0,4.8,"Health, education",50.3,99.9
+New Jersey,Two counties in New York metropolitan area,"18,940",0.2,6.3,30.5,33.6,26.6,2.8,"Health, education",100,95.8
+Tennessee,11 counties in middle Tennessee,"25,588",0.2,3.4,17.2,13.5,60.4,5.3,"Health, education",100,66.3
+Utah,Three counties in northern Utah,"24,734",0.6,4.2,1.8,20.7,68.4,4.2,"Health, education, early intervention",100,87.6
+Wisconsin,Eight counties in southeastern Wisconsin,"28,789",0.3,5.5,17.0,17.4,54.8,5.0,"Health, education, early intervention, Medicaid claims, state-funded long-term care program",100,100
+Total,"226,339",0.5,6.3,20.8,18.5,48.7,5.1,—,99.9,91.8
+FOOTNOTES,"* Persons of Hispanic origin might be of any race but are categorized as Hispanic; all racial groups are non-Hispanic.† Health sources include records from medical and service providers that evaluate children with developmental disabilities.§ For public schools in the surveillance area. In the absence of direct access to education sources, education data could be collected if they were included in a child’s medical or service records.¶ Denominator excludes school districts that were not included in the surveillance area, calculated from National Center for Education Statistics enrollment counts of third graders during the 2020–21 school year."

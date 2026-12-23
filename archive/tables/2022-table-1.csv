@@ -1,0 +1,20 @@
+TITLE,"Prevalence of autism spectrum disorder per 1,000 children aged 8 years with descriptions of surveillance sites and data sources — Autism and Developmental Disabilities Monitoring Network, 16 sites, United States, 2022"
+Site,Surveillance area description,Types of data sources used*,% population coverage of education data sources†,% of cases with records available for abstraction at ≥1 source§,Total population,No. with ASD,ASD prevalence (95% CI)¶
+Arizona,Part of one county in metropolitan Phoenix,Health and education,100,100,"6,709**",210,31.3 (27.4–35.7)
+Arkansas,21 counties in central Arkansas,Health and education,100,99.8,"15,319",457,29.8 (27.3–32.6)
+California,Part of one county in metropolitan San Diego,"Health, education, early intervention, and state developmental disability services",100,100,"15,212**",807,53.1 (49.6–56.7)
+Georgia,Three counties in metropolitan Atlanta,Health and education,97.3,80.3,"35,213","1,149",32.6 (30.8–34.5)
+Indiana,One county in metropolitan Indianapolis,Health and education,100,—††,"13,155",241,18.3 (16.2–20.8)
+Maryland,Five counties in the Baltimore area,"Health, education, and early intervention",100,99.8,"21,206",558,26.3 (24.2–28.6)
+Minnesota,Parts of three counties in the Twin Cities metropolitan area,Health and education,100,91.2,"17,331**",616,35.5 (32.9–38.4)
+Missouri,Three counties in metropolitan St. Louis,Health and education,68.0,100,"19,968",640,32.1 (29.7–34.6)
+New Jersey,Two counties in the New York metropolitan area,"Health, education, and early intervention",100,97.9,"18,334",623,34.0 (31.5–36.7)
+Pennsylvania,One county in suburban Philadelphia,"Health, education, early intervention, and Medicaid claims including state-funded long-term care programs",100,83.9,"7,066",335,47.4 (42.7–52.6)
+Puerto Rico,"32 municipalities in north, east, south, and central regions of Puerto Rico","Health, education, early intervention, Medicaid claims, and autism registry",100,98.7,"17,457",461,26.4 (24.1–28.9)
+Tennessee,11 counties in middle Tennessee,Health and education,100,88.8,"26,182",889,34.0 (31.8–36.2)
+Texas (Austin§§),Part of one county in south central Texas,Health and education,100,84.7,"4,356**",85,19.5 (15.8–24.1)
+Texas (Laredo),One county in south Texas,Health and education,99.7,83.0,"4,856",47,9.7 (7.3–12.8)
+Utah,Three counties in northern Utah,"Health, education, early intervention, and habilitative services",100,89.8,"24,395",658,27.0 (25.0–29.1)
+Wisconsin,Eight counties in southeastern Wisconsin,"Health, education, early intervention, Medicaid claims, and state-funded long-term care program",100,77.8,"28,098","1,078",38.4 (36.2–40.7)
+Total,90.9¶¶,"274,857","8,854",32.2 (31.6–32.9)
+FOOTNOTES,"Abbreviations: ASD = autism spectrum disorder.* Health sources include records from medical and service providers that evaluate children with developmental disabilities.† For public schools in the surveillance area.§ The percentage of children with electronic or physical records available from ≥1 source for abstraction. Certain data sources (e.g., Medicaid) are administrative in nature and do not have physical or electronic records such as developmental evaluations available for review.¶ 95% CIs were calculated using the Wilson score method.** Denominator excludes tracts that were not included in the surveillance area using American Community Survey data.†† Indiana did not have data from record abstraction available.§§ Site name reflects the location of the surveillance team and not the surveillance area.¶¶ The total number of cases with records available for abstraction at ≥1 source was 7,831 and total number of cases from sites with data from record abstraction available was 8,613."

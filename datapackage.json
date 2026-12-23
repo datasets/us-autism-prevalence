@@ -1,0 +1,1004 @@
+{
+  "name": "us-autism-prevalence",
+  "title": "US Autism Prevalence Among 8-Year-Olds",
+  "description": "Share of 8-year-olds identified with autism in the US communities the CDC tracks, every two years since 2000. In 2022 it was about 1 in 31, up from 1 in 150, and ranged from 1 in 19 to about 1 in 100 between places.",
+  "keywords": [
+    "autism prevalence",
+    "autism rates by year",
+    "autism 1 in 31",
+    "autism statistics us",
+    "autism by state",
+    "addm network",
+    "autism boys and girls",
+    "autism spectrum disorder",
+    "cdc autism data",
+    "child development"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US Public Domain",
+      "path": "https://www.cdc.gov/other/agencymaterials.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CDC, Autism and Developmental Disabilities Monitoring (ADDM) Network, 16 sites, 2022 (MMWR Surveillance Summaries, 2025) and 11 earlier reports",
+      "path": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12011386/"
+    },
+    {
+      "title": "CDC, autism prevalence studies (data.cdc.gov)",
+      "path": "https://data.cdc.gov/Public-Health-Surveillance/autism-prevalence-studies/9mw4-6adp"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 2200,
+    "gate": {
+      "minRows": 12,
+      "key": [
+        "year"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/sites.csv": {
+          "minRows": 137,
+          "key": [
+            "year",
+            "site"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/race-ethnicity.csv": {
+          "minRows": 37,
+          "key": [
+            "year",
+            "group"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/network.csv",
+      "name": "network",
+      "title": "Children identified with autism at age 8, all communities together",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Surveillance year: the year in which the children were aged 8."
+          },
+          {
+            "name": "sites",
+            "type": "integer",
+            "description": "Number of communities (sites) in the network that year, as the CDC counts them.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "children",
+            "type": "integer",
+            "description": "Children aged 8 living in the areas covered.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "identified",
+            "type": "integer",
+            "description": "Of those, children identified with autism.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "per_1000",
+            "type": "number",
+            "description": "Children identified with autism, per 1,000 aged 8.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "one_in",
+            "type": "integer",
+            "description": "The same rate as \"1 in N\": children divided by identified, rounded. The CDC sometimes rounds further, for example to 1 in 110 for 2006.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "lowest_site_per_1000",
+            "type": "number",
+            "description": "Rate in the community with the lowest rate.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "highest_site_per_1000",
+            "type": "number",
+            "description": "Rate in the community with the highest rate.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_per_1000",
+            "type": "number",
+            "description": "Boys identified with autism, per 1,000 aged 8. Blank before 2008, when the reports give it only for each community.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for boys_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for boys_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "girls_per_1000",
+            "type": "number",
+            "description": "Girls identified with autism, per 1,000 aged 8. Blank before 2008, when the reports give it only for each community.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "girls_ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for girls_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "girls_ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for girls_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_to_girls",
+            "type": "number",
+            "description": "Boys' rate divided by girls' rate. Blank before 2008, when the reports give it only for each community.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "method",
+            "type": "string",
+            "description": "How children were identified. Until 2016 trained clinicians judged each child's records; from 2018 a child counts if a diagnosis, a special education category or a medical code for autism is on record.",
+            "constraints": {
+              "enum": [
+                "records judged by clinicians",
+                "autism already on record"
+              ]
+            }
+          },
+          {
+            "name": "report",
+            "type": "string",
+            "format": "uri",
+            "description": "The CDC report the figures come from."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/sites.csv",
+      "name": "sites",
+      "title": "Children identified with autism at age 8, by community",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "site"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Surveillance year: the year in which the children were aged 8."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State, or Puerto Rico. The figures are for part of it unless the area says statewide or all counties."
+          },
+          {
+            "name": "site",
+            "type": "string",
+            "description": "The community. Same as state, except where a state had two separate areas that year."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "The area covered, in the report's words. Areas are often redrawn between years."
+          },
+          {
+            "name": "children",
+            "type": "integer",
+            "description": "Children aged 8 living in the area.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "identified",
+            "type": "integer",
+            "description": "Of those, children identified with autism.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "per_1000",
+            "type": "number",
+            "description": "Children identified with autism, per 1,000 aged 8.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "one_in",
+            "type": "integer",
+            "description": "The same rate as \"1 in N\": children divided by identified, rounded. The CDC sometimes rounds further, for example to 1 in 110 for 2006.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_per_1000",
+            "type": "number",
+            "description": "Boys identified with autism, per 1,000 aged 8.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for boys_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for boys_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "girls_per_1000",
+            "type": "number",
+            "description": "Girls identified with autism, per 1,000 aged 8.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "girls_ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for girls_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "girls_ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for girls_per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "boys_to_girls",
+            "type": "number",
+            "description": "Boys' rate divided by girls' rate.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "in_network_total",
+            "type": "string",
+            "description": "no for one row, six Colorado counties in 2008, which the CDC left out of that year's total because it had only health records there.",
+            "constraints": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/race-ethnicity.csv",
+      "name": "race-ethnicity",
+      "title": "Children identified with autism at age 8, by race and ethnicity",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "group"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Surveillance year: the year in which the children were aged 8."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Race or ethnicity in the CDC's words. Hispanic children may be of any race; the other groups leave them out. American Indian or Alaska Native appears from 2018, two or more races from 2020.",
+            "constraints": {
+              "enum": [
+                "White",
+                "Black",
+                "Hispanic",
+                "Asian or Pacific Islander",
+                "American Indian or Alaska Native",
+                "Two or more races"
+              ]
+            }
+          },
+          {
+            "name": "per_1000",
+            "type": "number",
+            "description": "Children identified with autism, per 1,000 aged 8. Differences reflect who gets assessed as well as anything else: see the README.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ci_low",
+            "type": "number",
+            "description": "Lower end of the CDC's 95% range for per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ci_high",
+            "type": "number",
+            "description": "Upper end of the CDC's 95% range for per_1000.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "identified-by-year",
+      "title": "About 1 in 31 eight-year-olds in CDC-tracked communities were identified with autism in 2022",
+      "description": "Share of 8-year-olds identified with autism in the communities the CDC follows, every two years. It was about 1 in 150 in 2000. Bars show the 95% range. The communities change between years and are not a sample of the whole US, and from 2018 the CDC counts children in a new way.",
+      "resources": [
+        "network"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.per_1000) / 10",
+            "as": "pct"
+          },
+          {
+            "calculate": "toNumber(datum.ci_low) / 10",
+            "as": "lo"
+          },
+          {
+            "calculate": "toNumber(datum.ci_high) / 10",
+            "as": "hi"
+          },
+          {
+            "calculate": "datum.yr < 2018 ? 'until 2016' : 'from 2018'",
+            "as": "era"
+          },
+          {
+            "calculate": "'1 in ' + toNumber(datum.one_in)",
+            "as": "lab"
+          },
+          {
+            "calculate": "format(datum.lo, '.2f') + '% to ' + format(datum.hi, '.2f') + '%'",
+            "as": "range"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "zero": false,
+              "nice": false,
+              "padding": 28
+            },
+            "axis": {
+              "format": "d",
+              "tickCount": 12,
+              "grid": false,
+              "labelFontSize": 12,
+              "titleFontSize": 12
+            }
+          }
+        },
+        "layer": [
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2017
+                }
+              ]
+            },
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeDash": [
+                4,
+                3
+              ]
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2017,
+                  "t": "New counting method"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -8,
+              "fontSize": 12,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative"
+              },
+              "y": {
+                "value": 14
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2017,
+                  "t": "from 2018"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -8,
+              "fontSize": 12,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative"
+              },
+              "y": {
+                "value": 30
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "y": {
+                "field": "pct",
+                "type": "quantitative",
+                "title": "Identified with autism, % of 8-year-olds",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "labelExpr": "datum.label + '%'",
+                  "tickCount": 6,
+                  "labelFontSize": 12,
+                  "titleFontSize": 12
+                }
+              },
+              "detail": {
+                "field": "era"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "rule",
+              "color": "#111827",
+              "strokeWidth": 5,
+              "opacity": 0.35
+            },
+            "encoding": {
+              "y": {
+                "field": "lo",
+                "type": "quantitative",
+                "title": "Identified with autism, % of 8-year-olds",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "labelExpr": "datum.label + '%'",
+                  "tickCount": 6,
+                  "labelFontSize": 12,
+                  "titleFontSize": 12
+                }
+              },
+              "y2": {
+                "field": "hi"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 55,
+              "opacity": 1,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "pct",
+                "type": "quantitative",
+                "title": "Identified with autism, % of 8-year-olds",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "labelExpr": "datum.label + '%'",
+                  "tickCount": 6,
+                  "labelFontSize": 12,
+                  "titleFontSize": 12
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year"
+                },
+                {
+                  "field": "lab",
+                  "title": "Identified"
+                },
+                {
+                  "field": "pct",
+                  "title": "% of 8-year-olds",
+                  "format": ".2f"
+                },
+                {
+                  "field": "range",
+                  "title": "95% range"
+                },
+                {
+                  "field": "sites",
+                  "title": "Communities"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2000 || datum.yr === 2010 || datum.yr === datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -16,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "pct",
+                "type": "quantitative",
+                "title": "Identified with autism, % of 8-year-olds",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "labelExpr": "datum.label + '%'",
+                  "tickCount": 6,
+                  "labelFontSize": 12,
+                  "titleFontSize": 12
+                }
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2018"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": 20,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "pct",
+                "type": "quantitative",
+                "title": "Identified with autism, % of 8-year-olds",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "labelExpr": "datum.label + '%'",
+                  "tickCount": 6,
+                  "labelFontSize": 12,
+                  "titleFontSize": 12
+                }
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "communities-2022",
+      "title": "In 2022, 1 in 19 children were identified with autism in the San Diego area and about 1 in 100 in Laredo",
+      "description": "Share of 8-year-olds identified with autism in each of the 16 communities the CDC followed in 2022. Bars show the 95% range. The CDC says research has not shown that living in certain places puts children at greater risk, and that gaps may come from access to services and ways of assessing children.",
+      "resources": [
+        "sites"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 430,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === datum.last"
+          },
+          {
+            "calculate": "toNumber(datum.per_1000) / 10",
+            "as": "pct"
+          },
+          {
+            "calculate": "toNumber(datum.ci_low) / 10",
+            "as": "lo"
+          },
+          {
+            "calculate": "toNumber(datum.ci_high) / 10",
+            "as": "hi"
+          },
+          {
+            "calculate": "toNumber(datum.identified)",
+            "as": "n"
+          },
+          {
+            "calculate": "toNumber(datum.children)",
+            "as": "d"
+          },
+          {
+            "calculate": "({\"Arizona\": \"Phoenix area, Arizona\", \"Arkansas\": \"Central Arkansas\", \"California\": \"San Diego area, California\", \"Georgia\": \"Atlanta area, Georgia\", \"Indiana\": \"Indianapolis area, Indiana\", \"Maryland\": \"Baltimore area, Maryland\", \"Minnesota\": \"Twin Cities, Minnesota\", \"Missouri\": \"St. Louis area, Missouri\", \"New Jersey\": \"New York area, New Jersey\", \"Pennsylvania\": \"Philadelphia suburbs\", \"Puerto Rico\": \"Puerto Rico (parts)\", \"Tennessee\": \"Middle Tennessee\", \"Texas (Austin)\": \"Austin area, Texas\", \"Texas (Laredo)\": \"Laredo area, Texas\", \"Utah\": \"Northern Utah\", \"Wisconsin\": \"Southeast Wisconsin\"})[datum.site] || datum.site",
+            "as": "place"
+          },
+          {
+            "calculate": "'1 in ' + toNumber(datum.one_in)",
+            "as": "lab"
+          },
+          {
+            "calculate": "format(datum.lo, '.1f') + '% to ' + format(datum.hi, '.1f') + '%'",
+            "as": "range"
+          },
+          {
+            "calculate": "datum.place + ': ' + datum.lab",
+            "as": "row"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "row",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "pct",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "labelFontSize": 12,
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 280,
+              "labelPadding": 8
+            }
+          }
+        },
+        "layer": [
+          {
+            "transform": [
+              {
+                "aggregate": [
+                  {
+                    "op": "sum",
+                    "field": "n",
+                    "as": "n"
+                  },
+                  {
+                    "op": "sum",
+                    "field": "d",
+                    "as": "d"
+                  }
+                ]
+              },
+              {
+                "calculate": "100 * datum.n / datum.d",
+                "as": "mean"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "color": "#4b5563",
+              "strokeDash": [
+                4,
+                3
+              ]
+            },
+            "encoding": {
+              "x": {
+                "field": "mean",
+                "type": "quantitative"
+              },
+              "y": null
+            }
+          },
+          {
+            "mark": {
+              "type": "rule",
+              "color": "#b6bcc6",
+              "strokeWidth": 5
+            },
+            "encoding": {
+              "x": {
+                "field": "lo",
+                "type": "quantitative",
+                "title": "Identified with autism, % of 8-year-olds",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "labelExpr": "datum.label + '%'",
+                  "tickCount": 7,
+                  "labelFontSize": 12,
+                  "titleFontSize": 12
+                }
+              },
+              "x2": {
+                "field": "hi"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 90,
+              "opacity": 1,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "pct",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "site",
+                  "title": "Community"
+                },
+                {
+                  "field": "area",
+                  "title": "Area covered"
+                },
+                {
+                  "field": "lab",
+                  "title": "Identified"
+                },
+                {
+                  "field": "pct",
+                  "title": "% of 8-year-olds",
+                  "format": ".1f"
+                },
+                {
+                  "field": "range",
+                  "title": "95% range"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "aggregate": [
+                  {
+                    "op": "sum",
+                    "field": "n",
+                    "as": "n"
+                  },
+                  {
+                    "op": "sum",
+                    "field": "d",
+                    "as": "d"
+                  }
+                ]
+              },
+              {
+                "calculate": "100 * datum.n / datum.d",
+                "as": "mean"
+              },
+              {
+                "calculate": "'All 16 together: 1 in ' + round(datum.d / datum.n)",
+                "as": "t"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "fontSize": 12,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "x": {
+                "field": "mean",
+                "type": "quantitative"
+              },
+              "y": {
+                "value": 417
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

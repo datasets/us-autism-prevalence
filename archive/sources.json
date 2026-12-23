@@ -1,0 +1,82 @@
+{
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6237390/fullTextXML": {
+  "bytes": 202841,
+  "sha256": "b2e46a513740641da05b6f6e6f2f3f5edfe09760262fb2156dc2ba7d7b86d785",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5919599/fullTextXML": {
+  "bytes": 251274,
+  "sha256": "c6f111115d0806d9262cf6ccfcf7d87e532d1ca3d152cc66e20169ac62097588",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7119644/fullTextXML": {
+  "bytes": 134239,
+  "sha256": "72b950a21398058524bb6189cb740ea192d8bdba68e77784847eeff17d7071bf",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8639024/fullTextXML": {
+  "bytes": 175029,
+  "sha256": "1dc51cbd29cea92bc02d8e5137559829443fc070dd7b03538b14ae9115ef18bd",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10042614/fullTextXML": {
+  "bytes": 179249,
+  "sha256": "734f11f7b04c0f5a75b330351300c4bf0d0c7a2d7eb2bae566977babf05a5e79",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12011386/fullTextXML": {
+  "bytes": 195109,
+  "sha256": "649a00358e18d3a78d23c51e03784aa26a646f34b67d06dba664a128b0c9f238",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5810a2.htm": {
+  "bytes": 74538,
+  "sha256": "bf959f468512538d6b1cc69e84afd88e5de7e8937d391c310f6ee1b6740e4a29",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5810a1.htm": {
+  "bytes": 285461,
+  "sha256": "fd383b6e66d95a163647d3fc7dbcc40f47af93bb4386bc6d4dc2f433a47ad53f",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/ss6103a1.htm": {
+  "bytes": 344457,
+  "sha256": "1d1181f8eba6b7497aa1b5b86851544db412619732104ea1aee92060d652bb13",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/ss6302a1.htm": {
+  "bytes": 206043,
+  "sha256": "c4d03428f9a843e5a5b2f34e0122a431da4059b1d30858c8ef87c1508cb71531",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s601a1t1.gif": {
+  "bytes": 44081,
+  "sha256": "711d201a581880ba2db617b146498d65ea8ce0038c5b2aed2d568fe974588621",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s601a1t2.gif": {
+  "bytes": 61139,
+  "sha256": "b350c6a13e082f60106c2c1152efa604c2624cc763a057c6cfeba529819948f8",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s601a2t1.gif": {
+  "bytes": 84898,
+  "sha256": "64d1c74c17d9a04dbb24a12a96642e2c1b98974e759234f2eb2ca1fdc2234db7",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s601a2t2.gif": {
+  "bytes": 79709,
+  "sha256": "ba7942f3cf7041c007b8251cd42b2e6cf9af98bf2f045a0e316888c2328142b3",
+  "retrieved": "2026-12-23"
+ },
+ "https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s601a2t3.gif": {
+  "bytes": 28633,
+  "sha256": "9e7da1a0a2991cdecda9f82e017d7c8b48bb28deb0c990c6f4c6d34d45ea8d26",
+  "retrieved": "2026-12-23"
+ },
+ "https://data.cdc.gov/resource/9mw4-6adp.csv?$limit=5000": {
+  "bytes": 85898,
+  "sha256": "d5f7c49ac8e187b7d88a014bc3150ae38e62a7347700a67640ed551687fd614f",
+  "retrieved": "2026-12-23"
+ }
+}

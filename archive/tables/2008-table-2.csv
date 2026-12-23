@@ -1,0 +1,41 @@
+TITLE,"TABLE 2. Estimated prevalence* of autism spectrum disorders (ASDs) per 1,000 children aged 8 years, by sex and race/ethnicity — Autism and Developmental Disabilities Monitoring Network, 14 sites, United States, 2008"
+Site,Total no.,Total no. with ASDs,Sex,Male-to-female prev ratio§
+Total†,Male,Female
+Prev,95% CI,Prev,95% CI,Prev,95% CI
+Alabama,"36,566",174,4.8,(4.1–5.5),8.1,(7.0–9.5),1.1,(0.7–1.8),7.2
+Arizona,"32,601",507,15.6,(14.3–17.0),25.1,(22.8–27.6),5.4,(4.4–6.7),4.6
+Arkansas,"4,940",52,10.5,(8.0–13.8),17.5,(13.0–23.6),3.6,(1.9–7),4.8
+Colorado¶,"7,725",91,11.8,(9.6–14.5),20.1,(16.1–25.0),2.9,(1.6–5.3),6.8
+Colorado**,"29,336",188,6.4,(5.6–7.4),10.4,(8.9–12.2),2.2,(1.6–3.1),4.7
+Florida,"29,366",211,7.2,(6.3–8.2),11.3,(9.7–13.1),2.9,(2.1–3.9),3.9
+Georgia,"50,427",601,11.9,(11.0–12.9),19.6,(18.0–21.4),3.8,(3.1–4.6),5.2
+Maryland,"27,022",336,12.4,(11.2–13.8),20.5,(18.3–23.1),3.9,(2.9–5.1),5.3
+Missouri,"25,668",357,13.9,(12.5–15.4),21.6,(19.2–24.3),5.9,(4.7–7.4),3.7
+New Jersey,"7,082",145,20.5,(17.4–24.1),34.2,(28.7–40.7),5.8,(3.8–9.1),5.8
+North Carolina,"36,913",525,14.2,(13.1–15.5),23.1,(21.0–25.3),5.1,(4.1–6.2),4.5
+Pennsylvania,"18,440",245,13.3,(11.7–15.1),22.2,(19.4–25.4),4.3,(3.1–5.8),5.2
+South Carolina,"23,769",264,11.1,(9.8–12.5),18.3,(16.1–20.9),3.5,(2.6–4.8),5.2
+Utah,"2,123",45,21.2,(15.8–28.4),31.7,(22.4–44.8),11.7,(6.8–20.1),2.7
+Wisconsin,"34,451",267,7.8,(6.9–8.7),11.7,(10.2–13.4),3.7,(2.9–4.7),3.2
+Total,"337,093","3,820",11.3,(11.0–11.7),18.4,(17.7–19.0),4.0,(3.7–4.3),4.6
+TITLE,"TABLE 2. (Continued) Estimated prevalence* of autism spectrum disorders (ASDs) per 1,000 children aged 8 years, by sex and race/ethnicity — Autism and Developmental Disabilities Monitoring Network, 14 sites, United States, 2008"
+Site,Race/Ethnicity,Prev ratio
+"White, non-Hispanic","Black, non-Hispanic",Hispanic,API,White-to-black,White-to-Hispanic,Black-to-Hispanic
+Prev,95% CI,Prev,95% CI,Prev,95% CI,Prev,95% CI
+Alabama,5.0,(4.2–6.0),4.0,(2.9–5.5),1.4,(0.5–4.4),4.1,(1.0–16.4),1.3,3.5††,2.8
+Arizona,20.7,(18.5–23.1),16.1,(11.2–23.1),8.9,(7.5–10.6),19.0,(11.8–30.6),1.3,2.3§§,1.8§§
+Arkansas,13.5,(9.5–19.1),7.1,(4.3–11.8),10.1,(3.3–31.4),—¶¶,—,1.9††,1.3,0.7
+Colorado¶,14.8,(11.5–19.1),10.5,(5.8–18.9),6.7,(4.1–11.1),2.6,(0.4–18.3),1.4,2.2§§,1.6§§
+Colorado**,7.3,(6.1–8.7),6.5,(3.4–12.4),3.5,(2.5–4.9),0.9,(0.1–6.0),1.1,2.1§§,1.8
+Florida,4.6,(3.2–6.5),3.0,(1.9–4.7),8.2,(6.9–9.8),2.2,(0.3–16),1.5,0.6§§,0.4§§
+Georgia,11.8,(10.3–13.5),11.9,(10.5–13.5),7.1,(5.5–9.2),15.9,(11.9–21.1),1.0,1.7§§,1.7§§
+Maryland,12.9,(11.4–14.7),11.7,(9.3–14.9),5.9,(3–11.9),8.2,(4.6–14.4),1.1,2.2††,2.0
+Missouri,14.6,(12.9–16.5),9.3,(7.1–12),9.0,(4.5–18),9.8,(4.9–19.6),1.6§§,1.6,1.0
+New Jersey,21.0,(16.5–26.8),20.6,(14.7–29),20.0,(14.7–27.2),3.1,(0.4–22),1.0,1.0,1.0
+North Carolina,14.6,(13.1–16.4),15.4,(13.1–18.1),7.6,(5.6–10.5),11.8,(7.2–19.3),1.0,1.9§§,2.0§§
+Pennsylvania,14.3,(11.4–17.9),12.7,(10.6–15.2),9.1,(6.3–13.2),8.4,(4.4–16.2),1.1,1.6††,1.4
+South Carolina,10.2,(8.6–12.2),9.9,(8.1–12.1),7.0,(3.6–13.5),—,—,1.0,1.5,1.4
+Utah,40.0,(28.9–55.5),25.9,(8.3–80.2),4.4,(1.7–11.8),—,—,1.5,9.0§§,5.8††
+Wisconsin,8.6,(7.5–9.9),5.0,(3.5–7.2),3.8,(2.4–6.1),2.4,(0.8–7.4),1.7§§,2.3§§,1.3
+Total,12.0,(11.5–12.5),10.2,(9.5–10.9),7.9,(7.2–8.6),9.7,(8.1–11.6),1.2§§,1.5§§,1.3§§
+FOOTNOTES,"Abbreviations: CI = confidence interval; API = Asian/Pacific Islander. * Per 1,000 children aged 8 years. † All children are included in the total regardless of race or ethnicity. Overall prevalence also includes children for whom race/ethnicity was unknown. § All sites identified statistically significantly higher prevalence among males compared with females (p<0.01). ¶ Colorado health and education source type surveillance area. ** Expanded Colorado health source type only surveillance area. †† Prevalence ratio statistically significant at p<0.05. §§ Prevalence ratio statistically significant at p<0.01. ¶¶ No children identified in this group."

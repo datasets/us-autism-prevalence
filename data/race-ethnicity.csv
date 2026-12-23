@@ -1,0 +1,38 @@
+year,group,per_1000,ci_low,ci_high
+2008,White,12.0,11.5,12.5
+2008,Black,10.2,9.5,10.9
+2008,Hispanic,7.9,7.2,8.6
+2008,Asian or Pacific Islander,9.7,8.1,11.6
+2010,White,15.8,15.2,16.3
+2010,Black,12.3,11.5,13.1
+2010,Hispanic,10.8,10.0,11.6
+2010,Asian or Pacific Islander,12.3,10.7,14.2
+2012,White,15.3,14.7,15.8
+2012,Black,13.1,12.3,13.9
+2012,Hispanic,10.2,9.4,10.9
+2012,Asian or Pacific Islander,11.4,9.9,13.1
+2014,White,17.2,16.5,17.8
+2014,Black,16.0,15.1,16.9
+2014,Hispanic,14.0,13.1,14.9
+2014,Asian or Pacific Islander,13.5,11.8,15.4
+2016,White,18.5,17.9,19.3
+2016,Black,18.3,17.2,19.4
+2016,Hispanic,15.4,14.4,16.4
+2016,Asian or Pacific Islander,17.9,15.9,20.1
+2018,White,21.2,20.3,22.0
+2018,Black,22.3,21.0,23.7
+2018,Hispanic,22.5,21.2,23.9
+2018,Asian or Pacific Islander,22.2,19.8,24.8
+2018,American Indian or Alaska Native,29.0,21.3,39.4
+2020,White,24.3,23.4,25.2
+2020,Black,29.3,27.9,30.9
+2020,Hispanic,31.6,30.0,33.3
+2020,Asian or Pacific Islander,33.4,30.5,36.4
+2020,American Indian or Alaska Native,26.5,18.5,37.8
+2020,Two or more races,22.9,20.3,25.8
+2022,White,27.7,26.8,28.7
+2022,Black,36.6,35.1,38.1
+2022,Hispanic,33.0,31.7,34.4
+2022,Asian or Pacific Islander,38.2,35.4,41.2
+2022,American Indian or Alaska Native,37.5,26.7,52.4
+2022,Two or more races,31.9,29.0,35.1

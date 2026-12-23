@@ -1,0 +1,14 @@
+TITLE,"TABLE 1. Number* and percentage of children aged 8 years, by race/ethnicity and site --- Autism and Developmental Disabilities Monitoring Network, eight Sites, United States, 2004"
+Site,Site institution,Surveillance area,Total no.,"White, non-Hispanic","Blac, non-Hispanic",Hispanic,API†,AI/AN§,Receiving special education¶ (%)),Abstracted for ASD** (%)
+No.,(%),No.,(% ),No.,(% ),No.,(% ),No.,(% )
+Sites with access to health records
+Alabama,Univ of Alabama--Birmingham,3 counties in central Alabama,"11,676","6,765",(57.9),"4,329",(37.1),377,(3.2),166,(1.4),39,(0.3),(16.7),(1.6)
+Missouri,Washington Univ--St. Louis,5 counties including metropolitan St. Louis,"26,970","18,818",(69.8),"6,651",(24.7),728,(2.7),697,(2.6),76,(0.3),(19.0),(1.1)
+Wisconsin,Univ of Wisconsin--Madison,3 counties in south central Wisconsin,"11,312","9,593",(84.8),554,(4.9),634,(5.6),497,(4.4),34,(0.3),(14.4),(1.3)
+Sites with access to education and health records
+Arizona,Univ of Arizona--Tucson,1 county (Maricopa) in metropolitan Phoenix,"13,620","6,571",(48.2),713,(5.2),"5,576",(40.9),422,(3.1),337,(2.5),(10.2),(2.1)
+Georgia,CDC,5 counties including metropolitan Atlanta,"45,190","18,270",(40.4),"19,176",(42.4),"5,167",(11.4),"2,461",(5.4),116,(0.3),(10.8),(1.7)
+Maryland,Johns Hopkins Univ,5 counties in suburban Baltimore,"20,981","15,044",(71.7),"4,213",(20.1),685,(3.3),976,(4.7),63,(0.3),(12.8),(1.3)
+North Carolina,Univ of North Carolina--Chapel Hill,8 counties in central North Carolina,"20,187","11,670",(57.8),"5,798",(28.7),"2,070",(10.3),570,(2.8),79,(0.4),(14.4),(1.6)
+South Carolina,Medical Univ of South Carolina,23 counties in the Coastal and Pee Dee regions,"22,399","11,875",(53.0),"9,335",(41.7),824,(3.7),256,(1.1),109,(0.5),(16.2),(1.1)
+FOOTNOTES,* Total numbers of children aged 8 years in each study area obtained from CDC's National Center for Health Statistics (NCHS) vintage 2007 postcensal population estimates. Surveillance area denominators exclude those school districts that did not allow access to records. † Asian/Pacific Islander. § American Indian/Alaska Native. ¶ Number of students in special education and total enrolled in districts in surveillance area for the 2003--2004 school year obtained from http://www.nces.ed.gov. ** Autism spectrum disorder. Represents the number of children identified as possibly having an ASD divided by the total number of children aged 8 years in the population.

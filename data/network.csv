@@ -1,0 +1,13 @@
+year,sites,children,identified,per_1000,ci_low,ci_high,one_in,lowest_site_per_1000,highest_site_per_1000,boys_per_1000,boys_ci_low,boys_ci_high,girls_per_1000,girls_ci_low,girls_ci_high,boys_to_girls,method,report
+2000,6,187761,1252,6.7,6.3,7.0,150,4.5,9.9,,,,,,,,records judged by clinicians,https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5601a1.htm
+2002,14,407578,2685,6.6,6.3,6.8,152,3.3,10.6,,,,,,,,records judged by clinicians,https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5601a2.htm
+2004,8,172335,1376,8.0,7.6,8.4,125,4.6,9.8,,,,,,,,records judged by clinicians,https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5810a2.htm
+2006,11,308038,2757,9.0,8.6,9.3,112,4.2,12.1,,,,,,,,records judged by clinicians,https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5810a1.htm
+2008,14,337093,3820,11.3,11.0,11.7,88,4.8,21.2,18.4,17.7,19.0,4.0,3.7,4.3,4.6,records judged by clinicians,https://www.cdc.gov/mmwr/preview/mmwrhtml/ss6103a1.htm
+2010,11,363749,5338,14.7,14.3,15.1,68,5.7,21.9,23.7,23.0,24.4,5.3,5.0,5.7,4.5,records judged by clinicians,https://www.cdc.gov/mmwr/preview/mmwrhtml/ss6302a1.htm
+2012,11,346978,5021,14.5,14.1,14.9,69,8.2,24.6,23.4,22.7,24.1,5.2,4.9,5.6,4.5,records judged by clinicians,https://pmc.ncbi.nlm.nih.gov/articles/PMC6237390/
+2014,11,325483,5473,16.8,16.4,17.3,59,13.1,29.3,26.6,25.8,27.4,6.6,6.2,7.0,4.0,records judged by clinicians,https://pmc.ncbi.nlm.nih.gov/articles/PMC5919599/
+2016,11,275419,5108,18.5,18.0,19.1,54,13.1,31.4,29.7,28.8,30.6,6.9,6.5,7.4,4.3,records judged by clinicians,https://pmc.ncbi.nlm.nih.gov/articles/PMC7119644/
+2018,11,220281,5058,23.0,22.3,23.6,44,16.5,38.9,36.5,35.4,37.6,8.8,8.2,9.4,4.2,autism already on record,https://pmc.ncbi.nlm.nih.gov/articles/PMC8639024/
+2020,11,226339,6245,27.6,26.9,28.3,36,23.1,44.9,43.0,41.9,44.2,11.4,10.7,12.0,3.8,autism already on record,https://pmc.ncbi.nlm.nih.gov/articles/PMC10042614/
+2022,16,274857,8854,32.2,31.6,32.9,31,9.7,53.1,49.2,48.1,50.3,14.3,13.7,15.0,3.4,autism already on record,https://pmc.ncbi.nlm.nih.gov/articles/PMC12011386/

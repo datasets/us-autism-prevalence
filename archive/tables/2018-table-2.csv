@@ -1,0 +1,16 @@
+TITLE,"Prevalence* of autism spectrum disorder among children aged 8 years, overall and by sex — Autism and Developmental Disabilities Monitoring Network, 11 sites, United States, 2018"
+Site,Overall†,Male prevalence (95% CI),Female prevalence (95% CI),Male-to-female prevalence ratio (95% CI)§
+No. with ASD,Total population,Prevalence (95% CI)
+Arizona,331,"13,313",24.9 (22.4–27.6),37.9 (33.6–42.7),11.2 (8.9–14.1),3.4 (2.6–4.4)
+Arkansas,353,"15,435",22.9 (20.6–25.3),36.7 (32.8–41.1),8.1 (6.3–10.4),4.5 (3.4–5.9)
+California,586,"15,076",38.9 (35.9–42.1),64.4 (59.2–70.2),12.3 (10.0–15.1),5.2 (4.2–6.5)
+Georgia,514,"23,580",21.8 (20.0–23.7),35.2 (32.1–38.7),7.8 (6.3– 9.5),4.5 (3.6–5.7)
+Maryland,423,"20,666",20.5 (18.6–22.5),33.1 (29.8–36.7),7.5 (6.0– 9.3),4.4 (3.5–5.7)
+Minnesota,277,"10,081",27.5 (24.5–30.9),43.7 (38.5–49.7),10.4 (7.9–13.6),4.2 (3.1–5.7)
+Missouri,405,"24,481",16.5 (15.0–18.2),25.0 (22.4–27.9),7.6 (6.2– 9.4),3.3 (2.6–4.1)
+New Jersey,491,"17,289",28.4 (26.0–31.0),45.6 (41.4–50.1),10.1 (8.2–12.5),4.5 (3.6–5.7)
+Tennessee,573,"25,237",22.7 (20.9–24.6),36.0 (32.9–39.3),8.8 (7.3–10.6),4.1 (3.3–5.1)
+Utah,548,"25,459",21.5 (19.8–23.4),33.1 (30.2–36.3),9.3 (7.7–11.1),3.6 (2.9–4.4)
+Wisconsin,557,"29,664",18.8 (17.3–20.4),30.0 (27.4–32.8),7.1 (5.9– 8.6),4.2 (3.4–5.2)
+Total,"5,058","220,281",23.0 (22.3–23.6),36.5 (35.4–37.6),8.8 (8.2– 9.4),4.2 (3.9–4.5)
+FOOTNOTES,"Abbreviations: ASD = autism spectrum disorder; CI = confidence interval.* Per 1,000 children aged 8 years.† All children are included in the total regardless of sex or race/ethnicity.§ Wilson score 95% CIs exclude 1.0 in all sites, indicating significantly higher prevalence among males than among females; Mantel Haenszel (Woolf) test of homogeneity of prevalence ratios across sites, p = 0.15, indicating little heterogeneity in prevalence ratios across sites."
